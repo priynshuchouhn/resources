@@ -1,6 +1,6 @@
 # Free Interview Resources
 
-> 11 free interview resources by Priyanshu Chouhan in one place: Java, Spring Boot, DSA, SQL, system design and GenAI guides, plus practice sheets.
+> 17 free interview resources by Priyanshu Chouhan in one place: Java, Spring Boot, DSA, SQL, system design, operating systems, networks, DBMS, microservices, testing, HR and GenAI guides, plus practice sheets.
 
 
 ## Java & Spring Boot
@@ -20,11 +20,26 @@
 - [DSA Pattern Mind Map](https://priynshuchouhn.github.io/dsa-pattern-mindmap/): Read the clue in a question and find the right pattern. Flashcards, Quiz.
 - [DSA Pattern Cheatsheet](https://priynshuchouhn.github.io/dsa-cheatsheet/): Clues, Java templates and problems on one page. 25 topics.
 
+## CS subjects
+
+- [Operating Systems Quick Revision](https://priynshuchouhn.github.io/os-quick-revision/): Processes, scheduling, deadlock, memory, files and Linux. 13 topics, 88 Q&As.
+- [Computer Networks Quick Revision](https://priynshuchouhn.github.io/networks-quick-revision/): Layers, routing, TCP, DNS, HTTPS and how to debug them. 14 topics, 93 Q&As.
+- [DBMS Quick Revision](https://priynshuchouhn.github.io/dbms-quick-revision/): ER models, normal forms, transactions, locks and B+ trees. 11 topics, 76 Q&As.
+
 ## System design
 
 - [HLD Quick Revision](https://priynshuchouhn.github.io/hld-quick-revision/): Design big systems: scaling, caching, queues and full problems. 33 topics, 38 problems.
 - [LLD Quick Revision](https://priynshuchouhn.github.io/lld-quick-revision/): OOP, SOLID, design patterns and worked designs in Java. 37 topics, 50 problems.
 
+## Backend & testing
+
+- [Microservices, Kafka & Redis Quick Revision](https://priynshuchouhn.github.io/microservices-quick-revision/): Sagas, retries, partitions, consumer lag, cache bugs and locks. 20 topics, 134 Q&As.
+- [Testing Quick Revision](https://priynshuchouhn.github.io/testing-quick-revision/): JUnit, Mockito, integration, contract, flaky and load tests. 20 topics, 120 Q&As.
+
 ## GenAI
 
 - [GenAI Quick Revision](https://priynshuchouhn.github.io/genai-quick-revision/): LLMs, prompting, RAG, agents, MCP and Spring AI. 43 topics, 213 Q&As.
+
+## HR round
+
+- [HR & Behavioural Quick Revision](https://priynshuchouhn.github.io/hr-quick-revision/): STAR stories, sample answers, conflict and salary talk. 20 topics, 108 questions.
