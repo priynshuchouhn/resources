@@ -1,0 +1,30 @@
+# Free Interview Resources
+
+> 11 free interview resources by Priyanshu Chouhan in one place: Java, Spring Boot, DSA, SQL, system design and GenAI guides, plus practice sheets.
+
+
+## Java & Spring Boot
+
+- [Java Quick Revision](https://priynshuchouhn.github.io/java-quick-revision/): Collections, streams, threads and the JVM, with code you can run. 30 topics, 191 Q&As.
+- [Spring Boot Quick Revision](https://priynshuchouhn.github.io/spring-boot-quick-revision/): Beans, REST, JPA, security, Kafka and deployment. 29 topics, 148 Q&As.
+
+## SQL
+
+- [SQL Quick Revision](https://priynshuchouhn.github.io/sql-quick-revision/): From SELECT and joins to window functions, locks and scaling. 26 topics, 88 Q&As.
+- [SQL Practice Sheet](https://priynshuchouhn.github.io/sql-sheet/): Questions grouped by pattern, on LeetCode and a practice database. 250 questions, 53 patterns.
+
+## DSA
+
+- [DSA Quick Revision](https://priynshuchouhn.github.io/dsa-quick-revision/): Every topic with Java code, Big‑O tables and practice questions. 25 topics, 667 questions.
+- [DSA Pattern Sheet](https://priynshuchouhn.github.io/dsa-sheet/): LeetCode questions grouped by pattern. Ticks what you already solved. 667 questions, 136 patterns.
+- [DSA Pattern Mind Map](https://priynshuchouhn.github.io/dsa-pattern-mindmap/): Read the clue in a question and find the right pattern. Flashcards, Quiz.
+- [DSA Pattern Cheatsheet](https://priynshuchouhn.github.io/dsa-cheatsheet/): Clues, Java templates and problems on one page. 25 topics.
+
+## System design
+
+- [HLD Quick Revision](https://priynshuchouhn.github.io/hld-quick-revision/): Design big systems: scaling, caching, queues and full problems. 33 topics, 38 problems.
+- [LLD Quick Revision](https://priynshuchouhn.github.io/lld-quick-revision/): OOP, SOLID, design patterns and worked designs in Java. 37 topics, 50 problems.
+
+## GenAI
+
+- [GenAI Quick Revision](https://priynshuchouhn.github.io/genai-quick-revision/): LLMs, prompting, RAG, agents, MCP and Spring AI. 43 topics, 213 Q&As.
