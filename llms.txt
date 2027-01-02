@@ -1,6 +1,6 @@
 # Free Interview Resources
 
-> 17 free interview resources by Priyanshu Chouhan in one place: Java, Spring Boot, DSA, SQL, system design, operating systems, networks, DBMS, microservices, testing, HR and GenAI guides, plus practice sheets.
+> 18 free interview resources by Priyanshu Chouhan in one place: Java, Spring Boot, DSA, SQL, system design, operating systems, networks, DBMS, microservices, testing, HR and GenAI guides, 1,780 interview questions with answers, and practice sheets.
 
 
 ## Java & Spring Boot
@@ -40,6 +40,7 @@
 
 - [GenAI Quick Revision](https://priynshuchouhn.github.io/genai-quick-revision/): LLMs, prompting, RAG, agents, MCP and Spring AI. 43 topics, 213 Q&As.
 
-## HR round
+## Questions & HR round
 
+- [Interview Questions and Answers](https://priynshuchouhn.github.io/interview-questions/): Questions with answers, common mistakes and follow-ups. 18 topics, 1,780 questions.
 - [HR & Behavioural Quick Revision](https://priynshuchouhn.github.io/hr-quick-revision/): STAR stories, sample answers, conflict and salary talk. 20 topics, 108 questions.
